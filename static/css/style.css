@@ -1,0 +1,51 @@
+.window2{
+    width: 325px;
+    height: 359px;
+    border-radius: 10px;
+    box-shadow: 4px 4px 10px rgba(0,0,0,25%);
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 146px;
+}
+.login2{
+    width: 252px;
+    height: 33px;
+    position: relative;
+    top: 42px;
+    left: 30px;
+    border-radius: 10px;
+    border-color: #5D5C60;
+}
+.password2{
+    width: 252px;
+    height: 33px;
+    position: relative;
+    top: 62px;
+    left: 30px;
+    border-radius: 10px;
+    border-color: #5D5C60;
+}
+.password32{
+    width: 252px;
+    height: 33px;
+    position: relative;
+    top: 82px;
+    left: 30px;
+    border-radius: 10px;
+    border-color: #5D5C60;
+    .vhod2 button{
+    position: relative;
+    top: 100px;
+    left: 80px;
+    width: 150px;
+    height: 28px;
+    border-radius: 7px;
+    color: white;
+    background-color: #62A7DA;
+    border-color: #62A7DA;
+}
+.window_hr2{
+    width: 280px;
+    position: relative;
+    top: 110px;
+}
